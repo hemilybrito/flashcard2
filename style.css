@@ -1,0 +1,120 @@
+/* Reset de estilos básicos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif; /* Fonte serifada similar à da imagem */
+}
+
+body {
+    background-color: #f7f3f0; /* Fundo levemente off-white/bege claro */
+    min-height: 100vh;
+}
+
+/* Barra de navegação */
+.navbar {
+    background-color: #61381E; /* Tom de marrom da imagem */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    color: #ffffff;
+}
+
+.navbar .logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.navbar .menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.navbar .menu a:hover {
+    text-decoration: underline;
+}
+
+/* Container Principal */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.titulo-principal {
+    font-size: 1.5rem;
+    color: #000000;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+/* Área dos Cards */
+.cards-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 0px; /* Grudados um no outro como na imagem */
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Estilização Individual dos Cards */
+.card {
+    background-color: #ffffff;
+    width: 50%;
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* Efeito de bordas arredondadas externas (esquerda e direita) */
+.card:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.card:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+/* Container da Imagem */
+.image-container {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Garante que a imagem preencha o espaço sem distorcer */
+}
+
+/* Texto abaixo da imagem */
+.texto-card {
+    padding: 15px;
+    text-align: left;
+    font-size: 0.85rem;
+    color: #333333;
+    line-height: 1.3;
+    min-height: 70px; /* Mantém a altura alinhada mesmo com textos diferentes */
+    background-color: #fcfcfc;
+}
+
+/* --- Efeito Interativo ao Passar o Mouse (Hover) --- */
+.card:hover {
+    transform: translateY(-5px); /* Eleva levemente o card */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Adiciona uma sombra elegante */
+    z-index: 10; /* Garante que o card focado fique por cima da sombra do outro */
+}
+
+/* Opcional: Destacar visualmente o card verdadeiro no hover */
+.card-verdade:hover .texto-card {
+    background-color: #edf7ed; /* Fundo sutilmente esverdeado para a verdade */
+}
+
+.card-mito:hover .texto-card {
+    background-color: #fdeded; /* Fundo sutilmente avermelhado para o mito */
+}
